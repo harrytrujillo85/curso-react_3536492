@@ -8,7 +8,7 @@
  const objeto = {nombre: "juan", edad: 30};
  const fecha = new Date()
 
- export const leccion = () => {
+ export const Leccion = () => {
   // <> </> es un frwg,wnto: agrupa varios elemnetos sin crewra un <div> de mas.
   return (
     <>
